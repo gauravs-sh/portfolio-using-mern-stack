@@ -27,26 +27,27 @@ This portfolio allows you to **add, edit, delete, and view projects dynamically*
 
 ## 📁 Project Structure
 
+```
 portfolio/
-│
 ├── backend/
-│ ├── config/
-│ │ └── db.js # MongoDB connection
-│ ├── models/
-│ │ └── Project.js # Project schema
-│ ├── routes/
-│ │ └── projects.js # API routes
-│ ├── server.js # Entry point
-│ ├── package.json
-│ └── .env # Environment variables
+│   ├── config/
+│   │   └── db.js           # MongoDB connection setup
+│   ├── models/
+│   │   └── Project.js      # Mongoose project schema
+│   ├── routes/
+│   │   └── projects.js     # Express API routes for projects
+│   ├── server.js           # Backend entry point
+│   ├── package.json
+│   └── .env                # Environment variables
 │
 └── frontend/
-├── src/
-│ ├── App.js # Main React app
-│ ├── index.js
-│ └── index.css # Tailwind CSS imports
-├── package.json
-└── tailwind.config.js
+    ├── src/
+    │   ├── App.js          # Main React component
+    │   ├── index.js        # React entry point
+    │   └── index.css       # Tailwind CSS imports
+    ├── package.json
+    └── tailwind.config.js
+```
 
 
 ## ⚙️ Setup & Installation
