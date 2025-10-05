@@ -1,0 +1,6 @@
+startApps.txt
+readme.txt
+backend/.env
+node_modules/
+desktop.ini
+.DS_Store
