@@ -29,8 +29,6 @@ function App() {
   });
   const [editingId, setEditingId] = useState(null); // Track which project is being edited
 
-  // const [message, setMessage] = useState("");
-
    useEffect(() => {
     fetchProjects();
   }, []);
